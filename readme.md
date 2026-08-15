@@ -1,3 +1,5 @@
+
+
 bsdiff 4.3:http://www.daemonology.net/bsdiff/bsdiff-4.3.tar.gz
 
 依赖 bzip2:
@@ -16,4 +18,4 @@ cpp: 直接写 cpp 文件里
 
 
 点击 Build -> Rebuild 即可生成 so 文件，
-在 libbsdiff/build/intermediates/cmake 下
+在 libbsdiff/build/intermediates/cmake 下，so 文件名为 libbsdiff.so
